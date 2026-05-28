@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?> <?import javafx.scene.layout.*?>
+<BorderPane prefHeight="768.0" prefWidth="1366.0" stylesheets="@style.css" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.netcafe.netserver.DashboardController">
+    <left>
+        <VBox prefWidth="200.0" spacing="15.0" style="-fx-background-color: #1e293b; -fx-padding: 20;">
+            <Label text="ADMIN SERVER" style="-fx-text-fill: white; -fx-font-size: 20;"/>
+            <Button fx:id="btnMap" onAction="#switchTab" text="Sơ đồ" maxWidth="Infinity"/>
+            <Button fx:id="btnUser" onAction="#switchTab" text="Hội viên" maxWidth="Infinity"/>
+            <Button fx:id="btnFood" onAction="#switchTab" text="FFood" maxWidth="Infinity"/>
+            <Button fx:id="btnSet" onAction="#switchTab" text="Cài đặt" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane style="-fx-padding: 20;">
+            <VBox fx:id="viewMap" spacing="20"><HBox fx:id="tilesBox" spacing="20"/><ScrollPane fitToWidth="true"><FlowPane fx:id="pcGrid" hgap="10" vgap="10"/></ScrollPane></VBox>
+            <VBox fx:id="viewUser" spacing="10" visible="false"><Button text="+ Thêm HV" onAction="#addUser"/><TableView fx:id="tblUser" VBox.vgrow="ALWAYS"><columns><TableColumn fx:id="colUName" text="Tài khoản" prefWidth="200"/><TableColumn fx:id="colUBal" text="Số dư" prefWidth="200"/><TableColumn fx:id="colURole" text="Quyền" prefWidth="100"/></columns></TableView></VBox>
+            <VBox fx:id="viewFood" spacing="10" visible="false"><Button text="+ Nhập Kho" onAction="#addFood"/><TableView fx:id="tblFood" VBox.vgrow="ALWAYS"><columns><TableColumn fx:id="colFName" text="Món ăn" prefWidth="300"/><TableColumn fx:id="colFPrice" text="Giá" prefWidth="150"/><TableColumn fx:id="colFStock" text="Tồn kho" prefWidth="100"/></columns></TableView></VBox>
+            <VBox fx:id="viewSet" spacing="10" visible="false"><Label text="Giá 1 giờ (VNĐ):"/><TextField fx:id="txtRate" maxWidth="200"/><Button text="Lưu" onAction="#saveSet"/></VBox>
+        </StackPane>
+    </center>
+    <right>
+        <VBox prefWidth="300" spacing="10" style="-fx-background-color: #1e293b; -fx-padding: 10;">
+            <Label text="ĐƠN HÀNG"/><ListView fx:id="orderList" prefHeight="200"/>
+            <Label text="CHAT"/><TextArea fx:id="chatArea" VBox.vgrow="ALWAYS" editable="false"/>
+            <HBox spacing="5"><TextField fx:id="chatInput" HBox.hgrow="ALWAYS"/><Button text="Gửi" onAction="#sendChat"/></HBox>
+        </VBox>
+    </right>
+</BorderPane>

@@ -1,0 +1,156 @@
+/* --- CÀI ĐẶT CHUNG (GLOBAL) --- */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #020617);
+    -fx-control-inner-background: #0f172a;
+}
+.label { -fx-text-fill: #f8fafc; }
+
+/* --- MENU BÊN TRÁI (SIDEBAR) --- */
+.sidebar {
+    -fx-background-color: rgba(30, 41, 59, 0.7);
+    -fx-border-color: #1e293b;
+    -fx-border-width: 0 2 0 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 15, 0, 0, 0);
+}
+.logo-text {
+    -fx-text-fill: linear-gradient(to right, #38bdf8, #818cf8);
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(three-pass-box, rgba(56,189,248,0.5), 10, 0, 0, 0);
+}
+.menu-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 15 20;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+.menu-btn:hover {
+    -fx-background-color: rgba(56, 189, 248, 0.1);
+    -fx-text-fill: #38bdf8;
+}
+.active-btn {
+    -fx-background-color: linear-gradient(to right, #0284c7, #38bdf8);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(56,189,248,0.5), 15, 0, 0, 0);
+}
+
+/* --- CARD MÁY TRẠM (PC) VỚI HIỆU ỨNG NEON --- */
+.pc-card {
+    -fx-background-color: linear-gradient(to bottom, #1e293b, #0f172a);
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+    -fx-border-color: #334155;
+    -fx-border-width: 2px;
+    -fx-padding: 15px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 5);
+}
+.pc-card:hover {
+    -fx-border-color: #38bdf8;
+    -fx-effect: dropshadow(three-pass-box, rgba(56,189,248,0.6), 15, 0, 0, 0);
+}
+.pc-name { -fx-font-size: 18px; -fx-font-weight: 900; -fx-text-fill: white; }
+
+/* Thêm class này khi máy có người chơi (Màu Đỏ Neon) */
+.pc-card-active {
+    -fx-border-color: #e11d48;
+    -fx-effect: dropshadow(three-pass-box, rgba(225, 29, 72, 0.6), 20, 0, 0, 0);
+}
+
+/* --- BẢNG DỮ LIỆU (TABLE VIEW) SIÊU ĐẸP --- */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #334155;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.table-view .column-header-background {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10 10 0 0;
+}
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 45px;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: #334155;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #38bdf8;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+.table-row-cell {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: white;
+    -fx-cell-size: 45px;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #1e293b;
+}
+.table-row-cell:odd { -fx-background-color: #162032; }
+.table-row-cell:selected { -fx-background-color: rgba(56, 189, 248, 0.3); -fx-text-fill: white; }
+
+/* --- KHU VỰC CHAT & INPUT --- */
+.chat-area, .list-view-custom {
+    -fx-background-color: transparent;
+    -fx-border-color: #334155;
+    -fx-border-radius: 10px;
+    -fx-padding: 5px;
+}
+.chat-area .content { -fx-background-color: #0f172a; }
+.chat-input {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: white;
+    -fx-border-color: #334155;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+}
+.send-btn {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+.send-btn:hover { -fx-effect: dropshadow(three-pass-box, rgba(59,130,246,0.5), 10, 0, 0, 0); }
+
+/* --- THANH CUỘN (SCROLLBAR) MÀU TỐI --- */
+.scroll-bar:horizontal, .scroll-bar:vertical { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: #334155; -fx-background-radius: 5px; }
+.scroll-bar .thumb:hover { -fx-background-color: #38bdf8; }
+/* --- SỬA LỖI NỀN TRẮNG CỦA SCROLL PANE --- */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Tùy chỉnh thanh cuộn cho hợp tông màu tối */
+.scroll-bar:horizontal, .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #0f172a;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+}
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #334155;
+    -fx-background-radius: 10px;
+}
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #38bdf8;
+}
